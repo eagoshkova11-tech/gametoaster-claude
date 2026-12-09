@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gametoaster": {
+      "type": "http",
+      "url": "https://gametoaster-claude.vercel.app/mcp/claude"
+    }
+  }
+}
